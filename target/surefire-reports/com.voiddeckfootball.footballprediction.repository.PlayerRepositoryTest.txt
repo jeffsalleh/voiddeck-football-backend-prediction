@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.voiddeckfootball.footballprediction.repository.PlayerRepositoryTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.533 s -- in com.voiddeckfootball.footballprediction.repository.PlayerRepositoryTest

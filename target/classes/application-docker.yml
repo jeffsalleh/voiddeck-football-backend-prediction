@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres:5432/football_prediction
+    username: ${DB_USERNAME:prediction_user}
+    password: ${DB_PASSWORD:prediction_pass}
+    driver-class-name: org.postgresql.Driver
+    
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+
+logging:
+  level:
+    com.voiddeckfootball.footballprediction: INFO
+    org.springframework.security: INFO
+    org.hibernate: WARN
+    root: INFO

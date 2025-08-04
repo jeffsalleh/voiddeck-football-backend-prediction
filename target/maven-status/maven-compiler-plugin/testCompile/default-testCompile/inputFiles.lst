@@ -1,0 +1,12 @@
+/Users/jbsalleh/dev/voiddeckfootball/backend/prediction/src/test/java/com/voiddeckfootball/footballprediction/config/TestConfig.java
+/Users/jbsalleh/dev/voiddeckfootball/backend/prediction/src/test/java/com/voiddeckfootball/footballprediction/controller/AdminControllerIntegrationTest.java
+/Users/jbsalleh/dev/voiddeckfootball/backend/prediction/src/test/java/com/voiddeckfootball/footballprediction/controller/AuthControllerIntegrationTest.java
+/Users/jbsalleh/dev/voiddeckfootball/backend/prediction/src/test/java/com/voiddeckfootball/footballprediction/controller/PredictionControllerIntegrationTest.java
+/Users/jbsalleh/dev/voiddeckfootball/backend/prediction/src/test/java/com/voiddeckfootball/footballprediction/repository/PlayerRepositoryTest.java
+/Users/jbsalleh/dev/voiddeckfootball/backend/prediction/src/test/java/com/voiddeckfootball/footballprediction/repository/PredictionRepositoryTest.java
+/Users/jbsalleh/dev/voiddeckfootball/backend/prediction/src/test/java/com/voiddeckfootball/footballprediction/security/JwtTokenProviderTest.java
+/Users/jbsalleh/dev/voiddeckfootball/backend/prediction/src/test/java/com/voiddeckfootball/footballprediction/security/SecurityConfigurationTest.java
+/Users/jbsalleh/dev/voiddeckfootball/backend/prediction/src/test/java/com/voiddeckfootball/footballprediction/service/AuthServiceTest.java
+/Users/jbsalleh/dev/voiddeckfootball/backend/prediction/src/test/java/com/voiddeckfootball/footballprediction/service/PredictionServiceTest.java
+/Users/jbsalleh/dev/voiddeckfootball/backend/prediction/src/test/java/com/voiddeckfootball/footballprediction/util/TestDataBuilder.java
+/Users/jbsalleh/dev/voiddeckfootball/backend/prediction/src/test/java/com/voiddeckfootball/footballprediction/util/TestSecurityUtils.java
